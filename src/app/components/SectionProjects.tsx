@@ -1,7 +1,7 @@
 import CardProject from "./CardProject";
 import { FaArrowRight } from "react-icons/fa";
-import ImageNullbank from "../../../public/screenshot_nullbank.png";
-import ImageFashionHair from "../../../public/screenshot_fashionhair.png";
+import ImageNullbank from "../../../public/images/screenshot_nullbank.png";
+import ImageComitiva from "../../../public/images/screenshot_comitiva.png";
 import Span from "./Span";
 
 export default function SectionProjects() {
@@ -17,7 +17,7 @@ export default function SectionProjects() {
                         <span>Saiba mais sobre o que estou fazendo</span>
                     </div>
                     <div className="div-container-right">
-                        <a target="_blank" href="https://github.com/dashboard">
+                        <a target="_blank" href="https://github.com/MatheusMartinsDeveloper?tab=repositories">
                             <FaArrowRight className="icon" />
                         </a>
                     </div>
@@ -32,27 +32,25 @@ export default function SectionProjects() {
                             <Span name="NextJS" />
                             <Span name="Typescript" /> 
                             <Span name="Tailwindcss" /> 
-                        </>
-                        }
+                        </>}
                         hrefProject={`https://nullbank-matheus.vercel.app`}
                         hrefCode={`https://github.com/MatheusMartinsDeveloper/Nullbank`}
                     />
                     <CardProject 
-                        image={ImageFashionHair}
+                        image={ImageComitiva}
                         category={`Fullstack`}
-                        name={`FashionHair`}
-                        paragraph={`A FashionHair é um salão de beleza de feminina, com funcionalidade para clientes e o proprietário.`}
+                        name={`Comitiva`}
+                        paragraph={`A Comitiva é uma marmitaria, com funcionalidade para clientes e o proprietário.`}
                         tools={<>
                             <Span name="NextJs" />
                             <Span name="Typescript" />
                             <Span name="TailwindCSS" />
-                            <Span name="NestJS" />
+                            <Span name="Java" />
                             <Span name="PostgreSQL" />
-                            <Span name="Prisma" />
                             <Span name="Docker" />
                         </>}
                         hrefProject={``}
-                        hrefCode={``}
+                        hrefCode={`https://github.com/MatheusMartinsDeveloper/Comitiva_Frontend`}
                     />
                 </div>
             </div>

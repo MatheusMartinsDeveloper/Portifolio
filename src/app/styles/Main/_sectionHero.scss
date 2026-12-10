@@ -62,7 +62,7 @@
         margin-top: 3%;
         width: 100%;
 
-        button:nth-child(1) {
+        a:nth-child(1) {
             position: relative;
             color: getColor("text", "gray");
             font: 500 normal 1em $fontPrimary;
@@ -70,9 +70,11 @@
             border: 1.5px solid getColor("text", "lightGray");
             border-radius: 50px;
             padding: 0.5em;
-            width: 10%;
+            width: fit-content;
+            min-width: 10%;
             cursor: pointer;
             overflow: hidden;
+            white-space: nowrap;
 
             span {
                 position: relative;
@@ -84,7 +86,8 @@
             }
 
             svg {
-                font: 500 normal 1.4em $fontPrimary;
+                font: 500 normal 1.7em $fontPrimary;
+                transform: rotate(-180deg);
             }
 
             &::after {
@@ -101,12 +104,16 @@
 
             &:hover::after {
                 transition: all 0.5s ease;
-                transform: translateY(-80%);
+                transform: translateY(-0%);
             }
 
             &:hover {
                 span {
                     color: getColor("text", "white");
+                }
+
+                svg {
+                    transform: rotate(0deg);
                 }
             }
         }

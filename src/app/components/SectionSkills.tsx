@@ -44,6 +44,8 @@ export default function SectionSkills() {
                                     <Span name="postgresql" />
                                     <Span name="mongodb" />
                                     <Span name="prisma" />
+                                    <Span name="java" />
+                                    <Span name="spring boot" />
                                 </>
                             }
                         />
@@ -53,8 +55,10 @@ export default function SectionSkills() {
                                 <>
                                     <Span name="git" />
                                     <Span name="github" />
+                                    <Span name="ci/cd" />
                                     <Span name="docker" />
                                     <Span name="vs code" />
+                                    <Span name="jira" />
                                 </>
                             }
                         />

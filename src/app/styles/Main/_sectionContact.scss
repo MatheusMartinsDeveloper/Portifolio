@@ -49,8 +49,35 @@
         }
 
         .div-title-second h2 {
+            display: grid;
             color: getColor("text", "veryDarkBlue");
             font: 400 normal 3em $fontPrimary;
+            text-align: center;
+            cursor: pointer;
+            width: fit-content;
+
+             span {
+                grid-area: 1 / 1;
+                transition: opacity 0.2s ease;
+            }
+
+            .email-text {
+                opacity: 1;
+            }
+
+            .copy-text {
+                opacity: 0;
+            }
+
+            &:hover {
+                .email-text {
+                    opacity: 0;
+                }
+
+                .copy-text {
+                    opacity: 1;
+                }
+            }
         }
 
         .div-contact {

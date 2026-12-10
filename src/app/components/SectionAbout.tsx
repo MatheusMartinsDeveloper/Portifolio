@@ -13,7 +13,7 @@ export default function SectionAbout() {
                     <h1> Eu sou <span></span> Matheus Martins. <br /> Um Desenvolvedor FullStack</h1>
                 </div>
                 <div className="div-paragraph">
-                    <p>Eu vivo no estado de São Paulo, Brasil, eu tenho 19 anos de idade. Eu estudo Sistemas de Informação <br />
+                    <p>Eu vivo no estado de São Paulo, Brasil, eu tenho 21 anos de idade. Eu estudo Sistemas de Informação <br />
                         na UNIFEB em Barretos. Todos os dias eu procuro me aprofundar cada vez mais no mundo da tecnologia, <br />
                         seja construindo sistemas ou resolvendo desafios. E estou sempre animado em explorar todas as possibilidades
                         nesse campo!
