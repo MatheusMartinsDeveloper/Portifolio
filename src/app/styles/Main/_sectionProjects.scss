@@ -154,3 +154,59 @@
         }
     }
 }
+
+@media (max-width: 768px) {
+    .section-projects {
+        height: auto;
+        padding: 4rem 1rem;
+
+        .div-container {
+            gap: 1.5rem;
+            width: 100%;
+
+            .div-container-second {
+                gap: 1rem;
+
+                .div-container-left h1 {
+                    font-size: clamp(1.75rem, 7vw, 2.5rem);
+                }
+
+                .div-container-right {
+                    flex: 0 0 3.5rem;
+                    width: 3.5rem;
+
+                    a {
+                        height: 3.5rem;
+                    }
+                }
+            }
+
+            .container-projects-details {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 3rem;
+                max-height: none;
+
+                .container-card-projects {
+                    gap: 1rem;
+
+                    .container-image {
+                        height: auto;
+
+                        .image {
+                            aspect-ratio: 16 / 10;
+                            object-fit: cover;
+                        }
+                    }
+
+                    .container-infos {
+                        gap: 0.75rem;
+
+                        .div-title h2 {
+                            font-size: 1.75rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

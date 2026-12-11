@@ -96,3 +96,49 @@
         height: 3px;
     }
 }
+
+@media (max-width: 768px) {
+    .section-about {
+        padding: 4rem 1rem 0;
+
+        .div-container {
+            width: 100%;
+
+            .div-title h1 {
+                font-size: clamp(2rem, 8vw, 2.3rem);
+            }
+
+            .div-paragraph p {
+                font-size: 1rem;
+            }
+
+            br {
+                display: none;
+            }
+
+            .div-container-card {
+                flex-direction: column;
+                gap: 1rem;
+
+                .div-card {
+                    width: 100%;
+                    padding: 1.5rem;
+
+                    div {
+                        .div-icon {
+                            width: 2.5rem;
+                        }
+
+                        p {
+                            text-wrap: wrap;
+                        }
+                    }
+                }
+            }
+        }
+
+        .line {
+            margin-top: 3rem;
+        }
+    }
+}

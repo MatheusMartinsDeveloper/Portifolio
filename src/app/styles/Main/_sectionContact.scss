@@ -147,3 +147,48 @@
         height: 3px;
     }
 }
+
+@media (max-width: 768px) {
+    .section-contact {
+        height: auto;
+        min-height: 80vh;
+        padding: 4rem 1rem 0;
+
+        .div-container {
+            gap: 2rem;
+
+            .div-title-span h1 {
+                font-size: clamp(1.75rem, 7vw, 2.5rem);
+                text-align: center;
+            }
+
+            .div-title-span div {
+                gap: 0.75rem;
+
+                span {
+                    font-size: 1rem;
+                }
+            }
+
+            .div-title-second h2 {
+                max-width: 100%;
+                font-size: clamp(1rem, 5vw, 1.5rem);
+                overflow-wrap: anywhere;
+            }
+
+            .div-contact {
+                flex-wrap: wrap;
+                gap: 0.75rem;
+
+                a {
+                    font-size: 0.85rem;
+                    letter-spacing: 2px;
+                }
+            }
+        }
+
+        .line {
+            margin-top: 3rem;
+        }
+    }
+}
