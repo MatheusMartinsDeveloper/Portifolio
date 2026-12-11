@@ -6,7 +6,6 @@ import { FaGithub } from "react-icons/fa";
 import { SiGmail } from "react-icons/si";
 
 const email = "matheus.profissional1e05@gmail.com";
-let emailDisplay = "matheus.profissional1e05@gmail.com";
 
 export default function SectionContact() {
     const [copied, setCopied] = useState(false);
@@ -15,9 +14,8 @@ export default function SectionContact() {
         try {
             await navigator.clipboard.writeText(email);
             setCopied(true);
-            emailDisplay = "E-mail copiado!";
-            setTimeout(() => setCopied(false), 200);
-        } catch (error) {}
+            setTimeout(() => setCopied(false), 3000);
+        } catch {}
     }
 
     return (
@@ -34,8 +32,8 @@ export default function SectionContact() {
                 </div>
                 <div className="div-title-second">
                     <h2 onClick={handleCopyEmail}>
-                        <span className="email-text">{emailDisplay}</span>
-                        <span className="copy-text">Copiar Email</span>
+                        <span className="email-text">{email}</span>
+                        <span className="copy-text">{copied ? "E-mail copiado!" : "Copiar Email"}</span>
                     </h2>
                 </div>
                 <div className="div-contact">
