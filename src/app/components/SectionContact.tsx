@@ -9,7 +9,6 @@ const email = "matheus.profissional1e05@gmail.com";
 let emailDisplay = "matheus.profissional1e05@gmail.com";
 
 export default function SectionContact() {
-    const [hoverEmail, setHoverEmail] = useState(false);
     const [copied, setCopied] = useState(false);
 
     async function handleCopyEmail() {
